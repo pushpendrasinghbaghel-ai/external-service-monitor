@@ -1,0 +1,19 @@
+{
+  "$schema": "./.dt-app/app.config.schema.json",
+  "environmentUrl": "https://demo.apps.dynatrace.com/",
+  "app": {
+    "name": "external-service-monitor",
+    "version": "0.1.0",
+    "description": "Monitor external service calls crossing your data center boundaries - track inbound/outbound traffic and middleware flows",
+    "id": "my.external.service.monitor",
+    "scopes": [
+      { "name": "storage:spans:read", "comment": "Read distributed trace spans for external call detection" },
+      { "name": "storage:entities:read", "comment": "Read service entities for names and metadata" },
+      { "name": "storage:metrics:read", "comment": "Read metrics for performance analysis" },
+      { "name": "storage:logs:read", "comment": "Read logs if needed" },
+      { "name": "state:user-app-states:read", "comment": "Read user-specific app settings" },
+      { "name": "state:user-app-states:write", "comment": "Write user-specific app settings" },
+      { "name": "state:user-app-states:delete", "comment": "Delete user-specific app settings" }
+    ]
+  }
+}
